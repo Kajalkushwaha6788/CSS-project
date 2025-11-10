@@ -1,0 +1,129 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background Image */
+.main_box {
+  width: 100%;
+  height: 100vh;
+  background: url("photo.jpg") no-repeat center center;
+  background-size: cover;
+}
+
+/* Hide Checkbox */
+#check {
+  display: none;
+}
+
+/* Menu Button */
+.btn_one {
+  position: fixed;
+  left: 15px;
+  top: 15px;
+  font-size: 32px;
+  cursor: pointer;
+  z-index: 2;
+}
+
+/* Sidebar Menu */
+/* Clear solid black sidebar */
+.sidebar_menu {
+  position: fixed;
+  left: -350px;
+  top: 0;
+  width: 300px;
+  height: 100vh;
+  background: black; /* pure black for clarity */
+  padding: 30px 20px;
+  transition: 0.4s;
+  border-right: 2px solid #ff002f;
+}
+
+/* logo text bigger & bold */
+.logo a {
+  text-decoration: none;
+  color: white;
+  font-size: 28px;
+  font-weight: 800;
+}
+.logo {
+  padding-top: 60px; /* top se niche laane ke liye */
+  padding-bottom: 30px;
+  text-align: left ;
+}
+
+
+/* Menu Style */
+.menu ul {
+  margin-top: 50px;
+}
+
+.menu ul li {
+  list-style: none;
+  margin: 18px 0;
+  display: flex;
+  align-items: center;
+}
+
+.menu ul li i {
+  margin-right: 15px;
+  font-size: 20px;
+  color: #ff002f;
+}
+
+/* Increase font size of menu text */
+.menu ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.menu ul li:hover a {
+  color: #ff002f;
+  margin-left: 10px;
+}
+
+/* Sidebar open */
+#check:checked ~ .sidebar_menu {
+  left: 0;
+}
+
+/* Close Button */
+.btn_two {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  font-size: 32px;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* Sidebar Icon Button Left Bar */
+.btn_one {
+  position: fixed;
+  left: 15px;
+  top: 15px;
+  font-size: 35px;
+  color: white;
+  cursor: pointer;
+  z-index: 20;
+}
+
+/* Social icons bigger & visible */
+.social_media a {
+  font-size: 25px;
+  margin: 0 12px;
+  color: white;
+  transition: 0.3s;
+}
+
+.social_media a:hover {
+  color: #ff002f;
+}
